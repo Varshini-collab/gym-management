@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🏋️ FitZone Gym</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div id="loginPage" class="login-container">
+
+<div class="login-box">
+
+<h1>🏋️‍♀️ FitZone Gym 💪</h1>
+
+<input type="text" id="username" placeholder="👤 Username">
+
+<input type="password" id="password" placeholder="🔒 Password">
+
+<button onclick="login()">🚀 Login</button>
+
+<p id="loginError"></p>
+
+</div>
+
+</div>
+
+<div id="dashboard" style="display:none;">
+
+<nav>
+
+<h2>🏋️ Gym Dashboard 💪</h2>
+
+<div>
+
+<button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+<button onclick="logout()">🚪 Logout</button>
+
+</div>
+
+</nav>
+
+<div class="cards">
+
+<div class="card">
+<h3>👥 Total Members</h3>
+<h1 id="totalMembers">0</h1>
+</div>
+
+<div class="card">
+<h3>💰 Revenue</h3>
+<h1 id="revenue">₹0</h1>
+</div>
+
+<div class="card">
+<h3>🔥 Attendance</h3>
+<h1 id="attendanceCount">0</h1>
+</div>
+
+</div>
+
+<div class="form-box">
+
+<h2>➕ Add New Member 🚀</h2>
+
+<input type="text" id="name" placeholder="Member Name">
+
+<input type="number" id="age" placeholder="Age">
+
+<select id="plan">
+<option>Monthly</option>
+<option>Quarterly</option>
+<option>Yearly</option>
+</select>
+
+<input type="number" id="amount" placeholder="Amount">
+
+<button onclick="addMember()">➕ Add Member</button>
+
+</div>
+
+<input
+type="text"
+id="search"
+class="search"
+placeholder="🔍 Search Member..."
+onkeyup="displayMembers()">
+
+<div class="chart-box">
+<canvas id="gymChart"></canvas>
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>👤 Name</th>
+<th>🎂 Age</th>
+<th>📅 Plan</th>
+<th>💰 Amount</th>
+<th>⚙️ Action</th>
+</tr>
+</thead>
+
+<tbody id="memberTable"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
